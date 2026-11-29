@@ -18,7 +18,7 @@ enum class FailureResponseTestCase(
     CATALOG_TIMEOUT("catalog-service response times out", TimeoutException("timed out"), "CATALOG_TIMEOUT"),
     CONNECTION_REFUSED("catalog-service refuses connection", ConnectException("Connection refused"), "CONNECTION_REFUSED"),
     PREMATURE_CLOSE("catalog-service drops connection unexpectedly", IOException("Connection prematurely close"), "SERVICE_UNAVAILABLE"),
-    UNKNOWN_FAILURE("catalog-service falls back without explivit exception", null, "SERVICE_UNAVAILABLE"),
+    UNKNOWN_FAILURE("catalog-service falls back without explicit exception", null, "SERVICE_UNAVAILABLE"),
     ;
 
     override fun toString() = "$description -> reason: $expectedReason"
